@@ -1,16 +1,10 @@
-# Практическая работа №3
-
-Диаграммы вариантов использования и текстовые спецификации.
+# ПР №3. Варианты использования UML
 
 [Отчёт](report/)
 
-## Диаграммы
-
-| Рисунок | Редактируемый файл | Изображение |
+| Схема | Файл для редактирования | Рисунок |
 |---|---|---|
-| 1 | [Исходник](diagrams/figure-01.drawio) | [Рисунок отчёта](diagrams/preview/figure-01.png) |
-| 2 | [Исходник](diagrams/figure-02.drawio) | [Рисунок отчёта](diagrams/preview/figure-02.png) |
-| 3 | [Исходник](diagrams/figure-03.drawio) | [Рисунок отчёта](diagrams/preview/figure-03.png) |
-| 4 | [Исходник](diagrams/figure-04.drawio) | [Рисунок отчёта](diagrams/preview/figure-04.png) |
-
-Исходники `.drawio` восстановлены по рисункам отчёта; изображения в `preview/` извлечены из DOCX без изменений.
+| Задачи посетителя | [drawio](diagrams/figure-01.drawio) | [PNG](diagrams/preview/figure-01.png) |
+| Расширения карты и расчёт расстояния | [drawio](diagrams/figure-02.drawio) | [PNG](diagrams/preview/figure-02.png) |
+| Поиск объектов и профиль высот | [drawio](diagrams/figure-03.drawio) | [PNG](diagrams/preview/figure-03.png) |
+| Личные данные пользователя | [drawio](diagrams/figure-04.drawio) | [PNG](diagrams/preview/figure-04.png) |

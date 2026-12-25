@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="main" name="Личные данные пользователя">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="Картографический сервис для изучения Марса" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;verticalAlign=top;spacingTop=15;fontSize=23;fontStyle=1;">
+          <mxGeometry x="230" y="20" width="930" height="900" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="Авторизованный&#10;пользователь" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;">
+          <mxGeometry x="60" y="380" width="100" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-8" value="UC-8&#10;«CRUD»&#10;Управление отметками" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;">
+          <mxGeometry x="380" y="140" width="650" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" edge="1" parent="1" source="user" target="UC-8" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-9" value="UC-9&#10;«CRUD»&#10;Управление коллекциями" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;">
+          <mxGeometry x="380" y="390" width="650" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="" edge="1" parent="1" source="user" target="UC-9" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-10" value="UC-10&#10;«CRUD»&#10;Управление сохранёнными видами карты" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;">
+          <mxGeometry x="380" y="640" width="650" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="" edge="1" parent="1" source="user" target="UC-10" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

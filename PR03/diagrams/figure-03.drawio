@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="main" name="Поиск и профиль высот">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="Картографический сервис для изучения Марса" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;verticalAlign=top;spacingTop=15;fontSize=23;fontStyle=1;">
+          <mxGeometry x="230" y="20" width="930" height="900" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-search" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;">
+          <mxGeometry x="60" y="170" width="100" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-profile" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;">
+          <mxGeometry x="60" y="650" width="100" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-2" value="UC-2&#10;Найти объект Марса" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;fontStyle=2;">
+          <mxGeometry x="420" y="130" width="570" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-2A" value="UC-2A&#10;Найти по названию" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;">
+          <mxGeometry x="280" y="390" width="370" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-2B" value="UC-2B&#10;Найти по типу" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;">
+          <mxGeometry x="730" y="390" width="370" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-5" value="UC-5&#10;Построить профиль высот" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;">
+          <mxGeometry x="280" y="700" width="390" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-5.1" value="UC-5.1&#10;Получить высоты вдоль линии" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;">
+          <mxGeometry x="800" y="700" width="320" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" edge="1" parent="1" source="visitor-search" target="UC-2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="" edge="1" parent="1" source="visitor-profile" target="UC-5" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="" edge="1" parent="1" source="UC-2A" target="UC-2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;endSize=18;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="" edge="1" parent="1" source="UC-2B" target="UC-2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;endSize=18;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="«include»" edge="1" parent="1" source="UC-5" target="UC-5.1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

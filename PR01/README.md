@@ -1,22 +1,16 @@
-# Практическая работа №1
-
-Структурный анализ системы. Диаграммы потоков данных.
+# ПР №1. Диаграммы потоков данных
 
 [Отчёт](report/)
 
-## Диаграммы
-
-| Рисунок | Редактируемый файл | Изображение |
+| Схема | Файл для редактирования | Рисунок |
 |---|---|---|
-| 1 | [Исходник](diagrams/figure-01.drawio) | [Рисунок отчёта](diagrams/preview/figure-01.png) |
-| 2 | [Исходник](diagrams/figure-02.drawio) | [Рисунок отчёта](diagrams/preview/figure-02.png) |
-| 3 | [Исходник](diagrams/figure-03.drawio) | [Рисунок отчёта](diagrams/preview/figure-03.png) |
-| 4 | [Исходник](diagrams/figure-04.drawio) | [Рисунок отчёта](diagrams/preview/figure-04.png) |
-| 5 | [Исходник](diagrams/figure-05.drawio) | [Рисунок отчёта](diagrams/preview/figure-05.png) |
-| 6 | [Исходник](diagrams/figure-06.drawio) | [Рисунок отчёта](diagrams/preview/figure-06.png) |
-| 7 | [Исходник](diagrams/figure-07.drawio) | [Рисунок отчёта](diagrams/preview/figure-07.png) |
-| 8 | [Исходник](diagrams/figure-08.drawio) | [Рисунок отчёта](diagrams/preview/figure-08.png) |
-| 9 | [Исходник](diagrams/figure-09.drawio) | [Рисунок отчёта](diagrams/preview/figure-09.png) |
-| 10 | [Исходник](diagrams/figure-10.drawio) | [Рисунок отчёта](diagrams/preview/figure-10.png) |
-
-Редактируемые схемы восстановлены по рисункам отчёта; расположение элементов может отличаться. Изображения в `preview/` извлечены из DOCX без изменений.
+| Контекстная диаграмма | [drawio](diagrams/figure-01.drawio) | [PNG](diagrams/preview/figure-01.png) |
+| Карта и поиск объектов | [drawio](diagrams/figure-02.drawio) | [PNG](diagrams/preview/figure-02.png) |
+| Миссии и измерения | [drawio](diagrams/figure-03.drawio) | [PNG](diagrams/preview/figure-03.png) |
+| Вход и изменение отметок | [drawio](diagrams/figure-04.drawio) | [PNG](diagrams/preview/figure-04.png) |
+| Сохранённые данные пользователя | [drawio](diagrams/figure-05.drawio) | [PNG](diagrams/preview/figure-05.png) |
+| Справочные данные | [drawio](diagrams/figure-06.drawio) | [PNG](diagrams/preview/figure-06.png) |
+| Импорт слоя | [drawio](diagrams/figure-07.drawio) | [PNG](diagrams/preview/figure-07.png) |
+| Администрирование | [drawio](diagrams/figure-08.drawio) | [PNG](diagrams/preview/figure-08.png) |
+| Построение профиля высот: декомпозиция | [drawio](diagrams/figure-09.drawio) | [PNG](diagrams/preview/figure-09.png) |
+| Импорт слоя: декомпозиция | [drawio](diagrams/figure-10.drawio) | [PNG](diagrams/preview/figure-10.png) |

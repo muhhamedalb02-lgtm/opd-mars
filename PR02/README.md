@@ -1,16 +1,10 @@
-# Практическая работа №2
-
-Логическая модель данных и словарь данных.
+# ПР №2. Логическая модель и словарь данных
 
 [Отчёт](report/)
 
-## Диаграммы
-
-| Рисунок | Редактируемый файл | Изображение |
+| Схема | Файл для редактирования | Рисунок |
 |---|---|---|
-| 1 | [Исходник](diagrams/figure-01.drawio) | [Рисунок отчёта](diagrams/preview/figure-01.png) |
-| 2 | [Исходник](diagrams/figure-02.drawio) | [Рисунок отчёта](diagrams/preview/figure-02.png) |
-| 3 | [Исходник](diagrams/figure-03.drawio) | [Рисунок отчёта](diagrams/preview/figure-03.png) |
-| 4 | [Исходник](diagrams/figure-04.drawio) | [Рисунок отчёта](diagrams/preview/figure-04.png) |
-
-Редактируемые схемы восстановлены по рисункам отчёта; расположение элементов может отличаться. Изображения в `preview/` извлечены из DOCX без изменений.
+| Пользователи и личные данные | [drawio](diagrams/figure-01.drawio) | [PNG](diagrams/preview/figure-01.png) |
+| Слои карты и история импорта | [drawio](diagrams/figure-02.drawio) | [PNG](diagrams/preview/figure-02.png) |
+| Объекты и миссии | [drawio](diagrams/figure-03.drawio) | [PNG](diagrams/preview/figure-03.png) |
+| Слои сохранённого вида | [drawio](diagrams/figure-04.drawio) | [PNG](diagrams/preview/figure-04.png) |

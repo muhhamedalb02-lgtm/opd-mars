@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="main" name="Слои и журнал импорта">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="1350" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="source" value="Источник данных" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=21;">
+          <mxGeometry x="40" y="20" width="400" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="source-fields" value="PK  Код источника&#10;Название источника&#10;Адрес источника" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;align=left;spacingLeft=12;verticalAlign=top;spacingTop=7;">
+          <mxGeometry x="40" y="62" width="400" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="layer" value="Картографический слой" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=21;">
+          <mxGeometry x="40" y="360" width="400" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="layer-fields" value="PK  Код слоя&#10;FK  Код источника&#10;Название слоя&#10;Описание слоя&#10;Вид слоя&#10;Опубликован" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;align=left;spacingLeft=12;verticalAlign=top;spacingTop=7;">
+          <mxGeometry x="40" y="402" width="400" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="version" value="Версия слоя" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=21;">
+          <mxGeometry x="730" y="360" width="400" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="version-fields" value="PK  Код версии&#10;FK  Код слоя&#10;Обозначение версии&#10;Путь к файлу&#10;Размер файла&#10;Контрольная сумма&#10;Единица высот&#10;Поверхность отсчета&#10;Значение NoData&#10;Дата добавления&#10;Текущая версия" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;align=left;spacingLeft=12;verticalAlign=top;spacingTop=7;">
+          <mxGeometry x="730" y="402" width="400" height="336" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="Пользователь" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=21;">
+          <mxGeometry x="40" y="980" width="400" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="user-fields" value="PK  Код пользователя&#10;FK  Код роли&#10;Логин&#10;Хеш пароля&#10;Статус записи&#10;Дата регистрации" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;align=left;spacingLeft=12;verticalAlign=top;spacingTop=7;">
+          <mxGeometry x="40" y="1022" width="400" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="import" value="Запись журнала импорта" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=21;">
+          <mxGeometry x="730" y="980" width="400" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="import-fields" value="PK/FK  Код версии&#10;FK  Код инициатора&#10;Дата импорта" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;align=left;spacingLeft=12;verticalAlign=top;spacingTop=7;">
+          <mxGeometry x="730" y="1022" width="400" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" edge="1" parent="1" source="source-fields" target="layer-fields" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="" edge="1" parent="1" source="layer-fields" target="version-fields" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="" edge="1" parent="1" source="version-fields" target="import-fields" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;startFill=0;endArrow=ERmandOne;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="" edge="1" parent="1" source="user-fields" target="import-fields" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="main" name="Контекстная DFD">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="process" value="0&#10;&#10;Обеспечить изучение&#10;поверхности Марса&#10;(картографический сервис)" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;ellipse;fontSize=23;">
+          <mxGeometry x="590" y="250" width="420" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=22;">
+          <mxGeometry x="30" y="100" width="310" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="Авторизованный&#10;пользователь" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=22;">
+          <mxGeometry x="30" y="580" width="310" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" value="Контент-менеджер" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=22;">
+          <mxGeometry x="1260" y="100" width="310" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="Администратор" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=22;">
+          <mxGeometry x="1260" y="580" width="310" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="provider" value="Поставщик планетных данных&#10;NASA PDS и USGS" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontSize=22;">
+          <mxGeometry x="500" y="940" width="600" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="Запросы карты, поиска,&#10;измерений и входа" edge="1" parent="1" source="visitor" target="process" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.25;entryX=0;entryY=0.25;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="Карта, результаты&#10;и статус входа" edge="1" parent="1" source="process" target="visitor" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.4;entryX=1;entryY=0.8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="Сеанс, коллекции,&#10;отметки, виды" edge="1" parent="1" source="user" target="process" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.25;entryX=0;entryY=0.75;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="Личные данные,&#10;файлы экспорта" edge="1" parent="1" source="process" target="user" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.9;entryX=1;entryY=0.8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="Правки каталогов,&#10;параметры импорта" edge="1" parent="1" source="manager" target="process" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.25;entryX=1;entryY=0.25;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="Результаты правок&#10;и импорта" edge="1" parent="1" source="process" target="manager" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.4;entryX=0;entryY=0.8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="Роли, статусы,&#10;публикация" edge="1" parent="1" source="admin" target="process" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.25;entryX=1;entryY=0.75;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="Статусы, слои,&#10;журнал" edge="1" parent="1" source="process" target="admin" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.9;entryX=0;entryY=0.8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-10" value="Запрос набора данных" edge="1" parent="1" source="process" target="provider" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.3;exitY=1;entryX=0.3;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-11" value="Набор данных&#10;и метаданные" edge="1" parent="1" source="provider" target="process" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.7;exitY=0;entryX=0.7;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

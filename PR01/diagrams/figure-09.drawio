@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="main" name="Декомпозиция построения профиля">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1700" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="process-7.1" value="Проверить параметры профиля" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="680" y="40" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="7.1-number" value="7.1" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="680" y="40" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="7.1-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="680" y="72" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="process-7.2" value="Получить выборку высот" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="680" y="410" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="7.2-number" value="7.2" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="680" y="410" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="7.2-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="680" y="442" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="process-7.3" value="Рассчитать профиль" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="680" y="780" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="7.3-number" value="7.3" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="680" y="780" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="7.3-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="680" y="812" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="process-7.4" value="Подготовить результат" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="680" y="1150" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="7.4-number" value="7.4" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="680" y="1150" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="7.4-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="680" y="1182" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-0" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="60" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-1" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="430" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-3" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="1170" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="Линия и параметры профиля" edge="1" parent="1" source="visitor-0" target="process-7.1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="Статус ошибки" edge="1" parent="1" source="process-7.1" target="visitor-0" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="Статус ошибки" edge="1" parent="1" source="process-7.2" target="visitor-1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="Профиль или статус ошибки" edge="1" parent="1" source="process-7.4" target="visitor-3" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="Проверенная линия и параметры" edge="1" parent="1" source="process-7.1" target="process-7.2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="Выборка высот и параметры профиля" edge="1" parent="1" source="process-7.2" target="process-7.3" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="Точки профиля, пропуски и статистика" edge="1" parent="1" source="process-7.3" target="process-7.4" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D1" value="Слои карты" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=partialRectangle;top=1;left=1;bottom=1;right=0;spacingLeft=48;">
+          <mxGeometry x="1400" y="430" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D1-code" value="D1" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;">
+          <mxGeometry x="1400" y="430" width="45" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="Запрос высот DEM" edge="1" parent="1" source="process-7.2" target="D1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-10" value="Высоты и метаданные DEM" edge="1" parent="1" source="D1" target="process-7.2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

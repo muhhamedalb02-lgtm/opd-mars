@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="main" name="Импорт картографического слоя">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1700" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="process-18" value="Импортировать&#10;картографический слой" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="680" y="650" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="18-number" value="18" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="680" y="650" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="18-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="680" y="682" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" value="Контент-менеджер" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="680" y="40" width="330" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="provider" value="Поставщик&#10;планетных данных" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="670" width="250" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D1" value="Слои карты" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=partialRectangle;top=1;left=1;bottom=1;right=0;spacingLeft=48;">
+          <mxGeometry x="1400" y="670" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D1-code" value="D1" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;">
+          <mxGeometry x="1400" y="670" width="45" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D7" value="Журнал импорта" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=partialRectangle;top=1;left=1;bottom=1;right=0;spacingLeft=48;">
+          <mxGeometry x="700" y="1370" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D7-code" value="D7" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;">
+          <mxGeometry x="700" y="1370" width="45" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="Сеанс и параметры импорта" edge="1" parent="1" source="manager" target="process-18" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.25;exitY=1;entryX=0.25;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="Статус импорта" edge="1" parent="1" source="process-18" target="manager" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.75;exitY=0;entryX=0.75;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="Запрос набора данных" edge="1" parent="1" source="process-18" target="provider" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="Набор данных и метаданные" edge="1" parent="1" source="provider" target="process-18" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="Запрос версии и новый слой" edge="1" parent="1" source="process-18" target="D1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="Версия и итог записи" edge="1" parent="1" source="D1" target="process-18" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="Запись об импорте" edge="1" parent="1" source="process-18" target="D7" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.25;exitY=1;entryX=0.25;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="Итог записи журнала" edge="1" parent="1" source="D7" target="process-18" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0.75;exitY=0;entryX=0.75;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

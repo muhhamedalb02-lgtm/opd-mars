@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="main" name="DFD первого уровня — фрагмент 1">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1600" pageHeight="1520" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="external-1" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="110" width="240" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="process-1" value="Показать карту Марса" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="650" y="90" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="1-number" value="1" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="650" y="90" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="1-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="650" y="122" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="Область и масштаб" edge="1" parent="1" source="external-1" target="process-1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="Карта и сведения об источнике" edge="1" parent="1" source="process-1" target="external-1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D1-1" value="Слои карты" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=partialRectangle;top=1;left=1;bottom=1;right=0;spacingLeft=48;">
+          <mxGeometry x="1350" y="110" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D1-1-code" value="D1" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;">
+          <mxGeometry x="1350" y="110" width="45" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="Запрос фрагмента карты" edge="1" parent="1" source="process-1" target="D1-1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="Изображение и метаданные" edge="1" parent="1" source="D1-1" target="process-1" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="external-2" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="490" width="240" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="process-2" value="Выбрать слои карты" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="650" y="470" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="2-number" value="2" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="650" y="470" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="2-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="650" y="502" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="Фильтр и набор слоев" edge="1" parent="1" source="external-2" target="process-2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="Список доступных слоев" edge="1" parent="1" source="process-2" target="external-2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D1-2" value="Слои карты" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=partialRectangle;top=1;left=1;bottom=1;right=0;spacingLeft=48;">
+          <mxGeometry x="1350" y="490" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D1-2-code" value="D1" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;">
+          <mxGeometry x="1350" y="490" width="45" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="Запрос каталога слоев" edge="1" parent="1" source="process-2" target="D1-2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="Описания и статусы слоев" edge="1" parent="1" source="D1-2" target="process-2" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="external-3" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="870" width="240" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="process-3" value="Найти объект Марса" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="650" y="850" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="3-number" value="3" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="650" y="850" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="3-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="650" y="882" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-10" value="Название и тип объекта" edge="1" parent="1" source="external-3" target="process-3" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-11" value="Результаты поиска" edge="1" parent="1" source="process-3" target="external-3" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2-3" value="Объекты Марса" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=partialRectangle;top=1;left=1;bottom=1;right=0;spacingLeft=48;">
+          <mxGeometry x="1350" y="870" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D2-3-code" value="D2" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;">
+          <mxGeometry x="1350" y="870" width="45" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-12" value="Поисковый запрос" edge="1" parent="1" source="process-3" target="D2-3" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-13" value="Подходящие объекты" edge="1" parent="1" source="D2-3" target="process-3" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="external-4" value="Посетитель" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;">
+          <mxGeometry x="30" y="1250" width="240" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="process-4" value="Показать карточку объекта" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;rounded=1;arcSize=12;verticalAlign=middle;spacingTop=32;">
+          <mxGeometry x="650" y="1230" width="330" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="4-number" value="4" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;strokeColor=none;">
+          <mxGeometry x="650" y="1230" width="330" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4-separator" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=line;strokeWidth=1;">
+          <mxGeometry x="650" y="1262" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-14" value="Идентификатор объекта" edge="1" parent="1" source="external-4" target="process-4" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-15" value="Карточка и координаты" edge="1" parent="1" source="process-4" target="external-4" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2-4" value="Объекты Марса" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;shape=partialRectangle;top=1;left=1;bottom=1;right=0;spacingLeft=48;">
+          <mxGeometry x="1350" y="1250" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D2-4-code" value="D2" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fillColor=none;">
+          <mxGeometry x="1350" y="1250" width="45" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-16" value="Запрос объекта" edge="1" parent="1" source="process-4" target="D2-4" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=1;exitY=0.24;entryX=0;entryY=0.24;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-17" value="Данные объекта" edge="1" parent="1" source="D2-4" target="process-4" style="html=0;rounded=0;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#ffffff;endArrow=block;exitX=0;exitY=0.76;entryX=1;entryY=0.76;verticalAlign=top;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
